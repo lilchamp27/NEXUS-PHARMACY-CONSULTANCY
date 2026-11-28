@@ -95,9 +95,21 @@ export function ForGps() {
             </Lede>
           </Reveal>
 
-          <Reveal delay={0.08} className="rounded-2xl border border-navy-900/[0.07] bg-paper p-8 shadow-card md:p-9">
-            <Checklist items={whoToRefer} />
-          </Reveal>
+          <div>
+            <Reveal delay={0.08}>
+              <img
+                src="/images/medicine-consult.jpg"
+                alt="A doctor holding a pill bottle while consulting a patient about their medication"
+                className="w-full rounded-2xl object-cover shadow-lift"
+                style={{ aspectRatio: '3/2' }}
+                loading="lazy"
+              />
+            </Reveal>
+
+            <Reveal delay={0.14} className="mt-8 rounded-2xl border border-navy-900/[0.07] bg-paper p-8 shadow-card md:p-9">
+              <Checklist items={whoToRefer} />
+            </Reveal>
+          </div>
         </div>
       </Section>
 

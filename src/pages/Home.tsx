@@ -177,13 +177,14 @@ function Hero() {
           transition={{ duration: 0.85, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
           className="relative"
         >
-          {/* offset plate behind the card */}
-          <span
-            aria-hidden="true"
-            className="absolute -bottom-4 -right-4 hidden h-full w-full rounded-3xl border border-rose/25 sm:block"
+          <img
+            src="/images/hero-care.jpg"
+            alt="A young caregiver helping an elderly man with his medication at home"
+            className="w-full rounded-3xl object-cover shadow-lift"
+            style={{ aspectRatio: '4/3' }}
           />
 
-          <div className="relative rounded-3xl border border-navy-900/[0.07] bg-paper p-8 shadow-lift md:p-10">
+          <div className="relative -mt-16 mx-4 rounded-3xl border border-navy-900/[0.07] bg-paper/95 p-8 shadow-lift backdrop-blur-sm md:-mt-20 md:mx-6 md:p-10">
             <h2 className="text-xl md:text-[1.375rem]">A review may help if the patient&hellip;</h2>
             <Checklist items={heroChecklist} className="mt-7" />
 

@@ -82,12 +82,25 @@ export function Services() {
             </div>
           </Reveal>
 
-          <Panel
-            title="What the pharmacist checks"
-            lede="Everything in the house that the patient takes or applies — not just what's on the script list."
-          >
-            <Checklist items={hmrChecks} light className="mt-8" />
-          </Panel>
+          <div>
+            <Reveal delay={0.08}>
+              <img
+                src="/images/pharmacy-display.jpg"
+                alt="An assortment of medications on a pharmacy counter"
+                className="w-full rounded-2xl object-cover shadow-lift"
+                style={{ aspectRatio: '3/2' }}
+                loading="lazy"
+              />
+            </Reveal>
+
+            <Panel
+              title="What the pharmacist checks"
+              lede="Everything in the house that the patient takes or applies — not just what's on the script list."
+              className="mt-8"
+            >
+              <Checklist items={hmrChecks} light className="mt-8" />
+            </Panel>
+          </div>
         </div>
       </Section>
 
