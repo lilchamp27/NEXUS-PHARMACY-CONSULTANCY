@@ -56,7 +56,7 @@ const services = [
   {
     title: 'Residential Medication Management Review',
     tag: 'RMMR · Aged care',
-    body: 'For people living in aged care facilities, the pharmacist visits on site and discusses the resident’s medicines with them, their family, carers and nursing staff. Recommendations account for how medicines are actually administered on the floor and are reported to the GP and care team together.',
+    body: "For people living in aged care facilities, the pharmacist visits on site and discusses the resident's medicines with them, their family, carers and nursing staff. Recommendations account for how medicines are actually administered on the floor and are reported to the GP and care team together.",
   },
   {
     title: 'Post-discharge medication reconciliation',
@@ -66,7 +66,7 @@ const services = [
   {
     title: 'Medication Management Plan & education',
     tag: 'Patient-facing',
-    body: 'Following the GP’s follow-up discussion, the patient receives a clear Medication Management Plan they can share with any clinician. It includes practical education on devices, timing and reminder strategies tailored to their daily routine.',
+    body: "Following the GP's follow-up discussion, the patient receives a clear Medication Management Plan they can share with any clinician. It includes practical education on devices, timing and reminder strategies tailored to their daily routine.",
   },
 ];
 
@@ -85,7 +85,7 @@ const pathway = [
   },
   {
     title: 'Follow-up',
-    body: 'The GP reviews the findings with the patient and agrees on a Medication Management Plan. With consent, the patient’s regular pharmacy receives a copy.',
+    body: "The GP reviews the findings with the patient and agrees on a Medication Management Plan. With consent, the patient's regular pharmacy receives a copy.",
   },
 ];
 
@@ -260,6 +260,16 @@ export function Home() {
           </p>
         </SectionHead>
 
+        <Reveal className="mb-12">
+          <img
+            src="/images/home-elderly-care.jpg"
+            alt="A family and their carer supporting an elderly man at the kitchen table"
+            className="w-full rounded-2xl object-cover shadow-lift"
+            style={{ aspectRatio: '16/7' }}
+            loading="lazy"
+          />
+        </Reveal>
+
         <Grid cols={3}>
           {problems.map((p, i) => (
             <Card key={p.title} icon={p.icon} title={p.title} delay={i * 0.08}>
@@ -338,19 +348,32 @@ export function Home() {
             </div>
           </Reveal>
 
-          <Panel
-            title="What lands in your inbox"
-            lede="A single report, written by a pharmacist who has sat at the patient’s kitchen table and checked what is actually in the cupboard. Findings first, reasoning underneath, references where they matter."
-          >
-            <StatRow
-              items={[
-                { value: 'Every medicine', label: 'Scripts, OTC, supplements' },
-                { value: 'Prioritised', label: 'Highest risk at the top' },
-                { value: 'Plain language', label: 'Patient copy included' },
-                { value: 'Your call', label: 'Advisory, not directive' },
-              ]}
-            />
-          </Panel>
+          <div>
+            <Reveal delay={0.08}>
+              <img
+                src="/images/medicine-consult.jpg"
+                alt="A doctor discussing medication options with a patient during a consultation"
+                className="w-full rounded-2xl object-cover shadow-lift"
+                style={{ aspectRatio: '3/2' }}
+                loading="lazy"
+              />
+            </Reveal>
+
+            <Panel
+              title="What lands in your inbox"
+              lede="A single report, written by a pharmacist who has sat at the patient&rsquo;s kitchen table and checked what is actually in the cupboard. Findings first, reasoning underneath, references where they matter."
+              className="mt-8"
+            >
+              <StatRow
+                items={[
+                  { value: 'Every medicine', label: 'Scripts, OTC, supplements' },
+                  { value: 'Prioritised', label: 'Highest risk at the top' },
+                  { value: 'Plain language', label: 'Patient copy included' },
+                  { value: 'Your call', label: 'Advisory, not directive' },
+                ]}
+              />
+            </Panel>
+          </div>
         </div>
       </Section>
 
@@ -366,22 +389,34 @@ export function Home() {
       {/* ----------------------------------------------------------------- FAQ */}
       <Section>
         <div className="grid gap-12 lg:grid-cols-[1fr_1.25fr] lg:gap-16">
-          <Reveal>
-            <Eyebrow>Common questions</Eyebrow>
-            <h2>The things people ask first.</h2>
-            <Lede className="mt-6">
-              If your question isn&rsquo;t here, get in touch — we would rather talk it through than
-              have a patient miss out on a review they&rsquo;d benefit from.
-            </Lede>
-            <div className="mt-8 flex flex-wrap gap-3">
-              <Button to="/for-patients" variant="ghost">
-                More for patients &amp; carers
-              </Button>
-              <Button to="/blog" variant="ghost">
-                Read the blog
-              </Button>
-            </div>
-          </Reveal>
+          <div>
+            <Reveal>
+              <img
+                src="/images/doctor-checkup.jpg"
+                alt="A doctor checking a patient's blood pressure during a home visit"
+                className="w-full rounded-2xl object-cover shadow-lift"
+                style={{ aspectRatio: '3/2' }}
+                loading="lazy"
+              />
+            </Reveal>
+
+            <Reveal delay={0.06} className="mt-10">
+              <Eyebrow>Common questions</Eyebrow>
+              <h2>The things people ask first.</h2>
+              <Lede className="mt-6">
+                If your question isn&rsquo;t here, get in touch — we would rather talk it through than
+                have a patient miss out on a review they&rsquo;d benefit from.
+              </Lede>
+              <div className="mt-8 flex flex-wrap gap-3">
+                <Button to="/for-patients" variant="ghost">
+                  More for patients &amp; carers
+                </Button>
+                <Button to="/blog" variant="ghost">
+                  Read the blog
+                </Button>
+              </div>
+            </Reveal>
+          </div>
 
           <Accordion items={homeFaqs} />
         </div>
