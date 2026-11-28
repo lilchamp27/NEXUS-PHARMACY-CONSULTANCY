@@ -86,20 +86,32 @@ export function ForPatients() {
             </p>
           </Reveal>
 
-          <Panel title="The short version">
-            <StatRow
-              single
-              items={[
-                { value: "It's free", label: 'No cost for the review itself' },
-                { value: 'At home', label: "You don't have to travel anywhere" },
-                { value: 'About an hour', label: 'Longer if you have questions' },
-                {
-                  value: 'Nothing changes without your doctor',
-                  label: 'We report back; they decide with you',
-                },
-              ]}
-            />
-          </Panel>
+          <div>
+            <Reveal delay={0.08}>
+              <img
+                src="/images/holding-medicine.jpg"
+                alt="A caregiver handing medication to a patient in a home setting"
+                className="w-full rounded-2xl object-cover shadow-lift"
+                style={{ aspectRatio: '3/2' }}
+                loading="lazy"
+              />
+            </Reveal>
+
+            <Panel title="The short version" className="mt-8">
+              <StatRow
+                single
+                items={[
+                  { value: "It's free", label: 'No cost for the review itself' },
+                  { value: 'At home', label: "You don't have to travel anywhere" },
+                  { value: 'About an hour', label: 'Longer if you have questions' },
+                  {
+                    value: 'Nothing changes without your doctor',
+                    label: 'We report back; they decide with you',
+                  },
+                ]}
+              />
+            </Panel>
+          </div>
         </div>
       </Section>
 

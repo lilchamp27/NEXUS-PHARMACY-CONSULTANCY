@@ -72,20 +72,33 @@ export function About() {
             </p>
           </Reveal>
 
-          <Panel
-            title="What we hold ourselves to"
-            lede="Four commitments that shape every review we accept."
-          >
-            <StatRow
-              single
-              items={[
-                { value: 'Face to face', label: 'Every review in person' },
-                { value: 'Unhurried', label: 'As long as the patient needs' },
-                { value: 'Evidence-led', label: 'Recommendations you can check' },
-                { value: 'Advisory', label: 'The prescriber decides' },
-              ]}
-            />
-          </Panel>
+          <div>
+            <Reveal delay={0.08}>
+              <img
+                src="/images/doctor-checkup.jpg"
+                alt="A doctor checking a patient's blood pressure during a health consultation"
+                className="w-full rounded-2xl object-cover shadow-lift"
+                style={{ aspectRatio: '3/2' }}
+                loading="lazy"
+              />
+            </Reveal>
+
+            <Panel
+              title="What we hold ourselves to"
+              lede="Four commitments that shape every review we accept."
+              className="mt-8"
+            >
+              <StatRow
+                single
+                items={[
+                  { value: 'Face to face', label: 'Every review in person' },
+                  { value: 'Unhurried', label: 'As long as the patient needs' },
+                  { value: 'Evidence-led', label: 'Recommendations you can check' },
+                  { value: 'Advisory', label: 'The prescriber decides' },
+                ]}
+              />
+            </Panel>
+          </div>
         </div>
       </Section>
 
